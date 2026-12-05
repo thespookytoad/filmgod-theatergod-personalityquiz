@@ -13,4 +13,4 @@ quiz_start()
 
 Or click the link!
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/thespookytoad/filmgod-theatergod-personalityquiz/blob/main/personalityquiz_github.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/thespookytoad/filmgod-theatergod-personalityquiz/blob/main/personalityquiz_github.ipynb)
